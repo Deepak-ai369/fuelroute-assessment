@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+db.sqlite3
+data/gaz_place.zip
